@@ -1,0 +1,5 @@
+'DoublePentagon.loopless' depends on axioms: [propext]
+'DoublePentagon.subcubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoublePentagon.no_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Strict Lean compilation and independent leanchecker exit code: 0
