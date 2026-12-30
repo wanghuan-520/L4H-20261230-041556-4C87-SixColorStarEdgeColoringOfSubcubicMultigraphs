@@ -1,0 +1,4 @@
+'StarPseudoforest.starEdge_of_layered_data' depends on axioms: [propext, Quot.sound]
+'StarPseudoforest.rim_mixed_no_alternation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarPseudoforest.centerThreeDepth' depends on axioms: [propext, Quot.sound]
+'StarPseudoforest.bridge_cross_no_alternation' depends on axioms: [propext, Classical.choice, Quot.sound]

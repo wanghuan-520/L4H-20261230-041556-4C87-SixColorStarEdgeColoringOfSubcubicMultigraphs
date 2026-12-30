@@ -1,0 +1,13 @@
+3 {}
+4 {}
+5 {}
+6 {}
+7 {}
+8 {}
+9 {'multigraphs': 48, 'rings_3': 48, 'paths': 2400}
+10 {'multigraphs': 728, 'rings_3': 728, 'paths': 40392, 'cycles': 3648}
+11 {'multigraphs': 7872, 'rings_3': 7872, 'paths': 485540, 'cycles': 48000}
+12 {'multigraphs': 77682, 'rings_3': 77394, 'paths': 5291324, 'cycles': 493808, 'rings_4': 288}
+general cactus generated representatives {'multigraphs': 86330, 'rings_3': 86042, 'paths': 5819656, 'cycles': 545456, 'rings_4': 288} through 12
+all checks completed
+elapsed 15.998s

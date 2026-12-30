@@ -1,0 +1,4 @@
+rim patterns 39596 four-edge words 1733991 through length 20
+two-cycle representatives by construction {'multigraphs': 173219, 'distance_1': 118694, 'paths': 10410028, 'distance_2': 37180, 'distance_3': 12288, 'distance_4': 3676, 'distance_5': 1057, 'distance_6': 272, 'distance_7': 52, 'cycles': 854816} through 12
+all checks completed
+elapsed 25.790s

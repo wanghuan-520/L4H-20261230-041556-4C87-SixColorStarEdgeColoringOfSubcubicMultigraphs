@@ -1,0 +1,9 @@
+1 {'trees': 1}
+2 {'trees': 3}
+3 {'trees': 9, 'unicyclic': 4}
+4 {'trees': 64, 'unicyclic': 45, 'cycles': 408}
+5 {'trees': 600, 'paths': 9120, 'unicyclic': 612, 'cycles': 2400}
+6 {'trees': 7290, 'paths': 231840, 'unicyclic': 10020, 'cycles': 38880}
+7 {'trees': 108150, 'paths': 5901840, 'unicyclic': 193140, 'cycles': 655200}
+total {'trees': 116117, 'unicyclic': 203821, 'cycles': 696888, 'paths': 6142800} completed through 7
+elapsed 20.183s
