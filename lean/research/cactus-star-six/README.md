@@ -23,3 +23,5 @@ Lužar, Mockovčiaková and Soták allow parallel edges and use a spanning cactu
 [Detailed prior-work check](prior-work.md)
 
 Run `python3 sharpness/independent.py` for the direct doubled-pentagon replay. To repeat the separate exploratory search, use `cd sharpness && python3 census.py 10`.
+
+The [cycle and theta block extension](theta/audit.md) gives a six-color bound for a wider class. It includes a finite certificate covering theta arms of arbitrary length and an independent closure verifier.
