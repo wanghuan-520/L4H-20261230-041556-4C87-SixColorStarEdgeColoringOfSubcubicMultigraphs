@@ -1,0 +1,6 @@
+11111: 2250 instances, 1465 with a long arm; 4562 actual interior long-arm ports; 447644 paths/cycles
+12121: 2250 instances, 1465 with a long arm; 0 actual interior long-arm ports; 237008 paths/cycles
+111111: 2250 instances, 1465 with a long arm; 6843 actual interior long-arm ports; 465892 paths/cycles
+112111: 2250 instances, 1465 with a long arm; 2281 actual interior long-arm ports; 293264 paths/cycles
+111111111: 2250 instances, 1465 with a long arm; 13686 actual interior long-arm ports; 520636 paths/cycles
+121112121: 2250 instances, 1465 with a long arm; 4562 actual interior long-arm ports; 273504 paths/cycles
